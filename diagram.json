@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "author": "2207007",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-v1", "id": "esp32", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": -100, "left": 50, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "led1", "top": -100, "left": 150, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -50, "left": 150, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "btn1:1.l", "esp32:GND", "black", [] ],
+    [ "btn1:2.l", "esp32:18", "green", [] ],
+    [ "led1:A", "r1:1", "red", [] ],
+    [ "r1:2", "esp32:19", "red", [] ],
+    [ "led1:C", "esp32:GND", "black", [] ]
+  ],
+  "dependencies": {}
+}
